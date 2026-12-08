@@ -1,0 +1,121 @@
+student_id,student_number,course_id,course_code,course_name,description,instructor_id,academic_title,enroll_date
+101,S26001,1,DB201,Relational Database Design,"Keys, dependencies and relational design.",1,Professor,2026-09-07
+101,S26001,2,NET201,Computer Networks,"Transport, addressing and subnetting.",2,Associate Professor,2026-09-09
+101,S26001,10,SWE201,Software Engineering,"Requirements, interfaces and version control.",10,Associate Professor,2026-09-11
+102,S26002,6,ALG201,Algorithms,"Complexity, graphs and problem solving.",6,Associate Professor,2026-09-10
+102,S26002,7,DIG201,Digital Logic,Boolean logic and sequential circuits.,7,Assistant Professor,2026-09-12
+102,S26002,15,LA201,Linear Algebra,"Matrices, rank and vector spaces.",15,Assistant Professor,2026-09-14
+103,S26003,11,MEM201,Memory Systems,"Caches, main memory and locality.",11,Assistant Professor,2026-09-13
+103,S26003,12,MAT201,Discrete Mathematics,"Sets, graphs and counting.",12,Lecturer,2026-09-15
+103,S26003,20,DST201,Distributed Systems,"Communication, replication and clocks.",20,Lecturer,2026-09-17
+104,S26004,1,DB201,Relational Database Design,"Keys, dependencies and relational design.",1,Professor,2026-09-20
+104,S26004,16,CMP201,Compiler Design,"Tokens, parsing and intermediate code.",16,Lecturer,2026-09-16
+104,S26004,17,CON201,Concurrent Programming,Threads and synchronization.,17,Professor,2026-09-18
+105,S26005,6,ALG201,Algorithms,"Complexity, graphs and problem solving.",6,Associate Professor,2026-09-23
+105,S26005,21,DB301,Applied Database Design,Schema design workshop.,1,Professor,2026-09-19
+105,S26005,22,NET301,Network Protocols,,2,Associate Professor,2026-09-21
+106,S26006,2,NET201,Computer Networks,"Transport, addressing and subnetting.",2,Associate Professor,2026-09-22
+106,S26006,3,ARC201,Computer Architecture,Processor datapaths and memory behavior.,3,Assistant Professor,2026-09-07
+106,S26006,11,MEM201,Memory Systems,"Caches, main memory and locality.",11,Assistant Professor,2026-09-09
+107,S26007,7,DIG201,Digital Logic,Boolean logic and sequential circuits.,7,Assistant Professor,2026-09-08
+107,S26007,8,EMB201,Embedded Systems,Microcontroller peripherals and interrupts.,8,Lecturer,2026-09-10
+107,S26007,16,CMP201,Compiler Design,"Tokens, parsing and intermediate code.",16,Lecturer,2026-09-12
+108,S26008,12,MAT201,Discrete Mathematics,"Sets, graphs and counting.",12,Lecturer,2026-09-11
+108,S26008,13,STA201,Probability for Engineers,Random variables and expectation.,13,Professor,2026-09-13
+108,S26008,21,DB301,Applied Database Design,Schema design workshop.,1,Professor,2026-09-15
+109,S26009,2,NET201,Computer Networks,"Transport, addressing and subnetting.",2,Associate Professor,2026-09-18
+109,S26009,17,CON201,Concurrent Programming,Threads and synchronization.,17,Professor,2026-09-14
+109,S26009,18,TST201,Software Testing,Test design and coverage.,18,Associate Professor,2026-09-16
+110,S26010,7,DIG201,Digital Logic,Boolean logic and sequential circuits.,7,Assistant Professor,2026-09-21
+110,S26010,22,NET301,Network Protocols,,2,Associate Professor,2026-09-17
+110,S26010,23,ARC301,Processor Design,Datapath and control design.,3,Assistant Professor,2026-09-19
+111,S26011,3,ARC201,Computer Architecture,Processor datapaths and memory behavior.,3,Assistant Professor,2026-09-20
+111,S26011,4,OS201,Operating Systems,"Processes, scheduling and virtual memory.",4,Lecturer,2026-09-22
+111,S26011,12,MAT201,Discrete Mathematics,"Sets, graphs and counting.",12,Lecturer,2026-09-07
+112,S26012,8,EMB201,Embedded Systems,Microcontroller peripherals and interrupts.,8,Lecturer,2026-09-23
+112,S26012,9,C201,Systems Programming in C,"Pointers, storage and types.",9,Professor,2026-09-08
+112,S26012,17,CON201,Concurrent Programming,Threads and synchronization.,17,Professor,2026-09-10
+113,S26013,13,STA201,Probability for Engineers,Random variables and expectation.,13,Professor,2026-09-09
+113,S26013,14,NUM201,Numerical Methods,Approximation and iterative solvers.,14,Associate Professor,2026-09-11
+113,S26013,22,NET301,Network Protocols,,2,Associate Professor,2026-09-13
+114,S26014,3,ARC201,Computer Architecture,Processor datapaths and memory behavior.,3,Assistant Professor,2026-09-16
+114,S26014,18,TST201,Software Testing,Test design and coverage.,18,Associate Professor,2026-09-12
+114,S26014,19,IR201,Information Retrieval,Indexes and retrieval evaluation.,19,Assistant Professor,2026-09-14
+115,S26015,8,EMB201,Embedded Systems,Microcontroller peripherals and interrupts.,8,Lecturer,2026-09-19
+115,S26015,23,ARC301,Processor Design,Datapath and control design.,3,Assistant Professor,2026-09-15
+115,S26015,24,OS301,Systems Laboratory,,4,Lecturer,2026-09-17
+116,S26016,4,OS201,Operating Systems,"Processes, scheduling and virtual memory.",4,Lecturer,2026-09-18
+116,S26016,5,DS201,Data Structures,Linear structures and search trees.,5,Professor,2026-09-20
+116,S26016,13,STA201,Probability for Engineers,Random variables and expectation.,13,Professor,2026-09-22
+117,S26017,9,C201,Systems Programming in C,"Pointers, storage and types.",9,Professor,2026-09-21
+117,S26017,10,SWE201,Software Engineering,"Requirements, interfaces and version control.",10,Associate Professor,2026-09-23
+117,S26017,18,TST201,Software Testing,Test design and coverage.,18,Associate Professor,2026-09-08
+118,S26018,14,NUM201,Numerical Methods,Approximation and iterative solvers.,14,Associate Professor,2026-09-07
+118,S26018,15,LA201,Linear Algebra,"Matrices, rank and vector spaces.",15,Assistant Professor,2026-09-09
+118,S26018,23,ARC301,Processor Design,Datapath and control design.,3,Assistant Professor,2026-09-11
+119,S26019,4,OS201,Operating Systems,"Processes, scheduling and virtual memory.",4,Lecturer,2026-09-14
+119,S26019,19,IR201,Information Retrieval,Indexes and retrieval evaluation.,19,Assistant Professor,2026-09-10
+119,S26019,20,DST201,Distributed Systems,"Communication, replication and clocks.",20,Lecturer,2026-09-12
+120,S26020,1,DB201,Relational Database Design,"Keys, dependencies and relational design.",1,Professor,2026-09-15
+120,S26020,9,C201,Systems Programming in C,"Pointers, storage and types.",9,Professor,2026-09-17
+120,S26020,24,OS301,Systems Laboratory,,4,Lecturer,2026-09-13
+121,S26021,5,DS201,Data Structures,Linear structures and search trees.,5,Professor,2026-09-16
+121,S26021,6,ALG201,Algorithms,"Complexity, graphs and problem solving.",6,Associate Professor,2026-09-18
+121,S26021,14,NUM201,Numerical Methods,Approximation and iterative solvers.,14,Associate Professor,2026-09-20
+122,S26022,10,SWE201,Software Engineering,"Requirements, interfaces and version control.",10,Associate Professor,2026-09-19
+122,S26022,11,MEM201,Memory Systems,"Caches, main memory and locality.",11,Assistant Professor,2026-09-21
+122,S26022,19,IR201,Information Retrieval,Indexes and retrieval evaluation.,19,Assistant Professor,2026-09-23
+123,S26023,15,LA201,Linear Algebra,"Matrices, rank and vector spaces.",15,Assistant Professor,2026-09-22
+123,S26023,16,CMP201,Compiler Design,"Tokens, parsing and intermediate code.",16,Lecturer,2026-09-07
+123,S26023,24,OS301,Systems Laboratory,,4,Lecturer,2026-09-09
+124,S26024,5,DS201,Data Structures,Linear structures and search trees.,5,Professor,2026-09-12
+124,S26024,20,DST201,Distributed Systems,"Communication, replication and clocks.",20,Lecturer,2026-09-08
+124,S26024,21,DB301,Applied Database Design,Schema design workshop.,1,Professor,2026-09-10
+125,S26025,1,DB201,Relational Database Design,"Keys, dependencies and relational design.",1,Professor,2026-09-11
+125,S26025,2,NET201,Computer Networks,"Transport, addressing and subnetting.",2,Associate Professor,2026-09-13
+125,S26025,10,SWE201,Software Engineering,"Requirements, interfaces and version control.",10,Associate Professor,2026-09-15
+126,S26026,6,ALG201,Algorithms,"Complexity, graphs and problem solving.",6,Associate Professor,2026-09-14
+126,S26026,7,DIG201,Digital Logic,Boolean logic and sequential circuits.,7,Assistant Professor,2026-09-16
+126,S26026,15,LA201,Linear Algebra,"Matrices, rank and vector spaces.",15,Assistant Professor,2026-09-18
+127,S26027,11,MEM201,Memory Systems,"Caches, main memory and locality.",11,Assistant Professor,2026-09-17
+127,S26027,12,MAT201,Discrete Mathematics,"Sets, graphs and counting.",12,Lecturer,2026-09-19
+127,S26027,20,DST201,Distributed Systems,"Communication, replication and clocks.",20,Lecturer,2026-09-21
+128,S26028,1,DB201,Relational Database Design,"Keys, dependencies and relational design.",1,Professor,2026-09-07
+128,S26028,16,CMP201,Compiler Design,"Tokens, parsing and intermediate code.",16,Lecturer,2026-09-20
+128,S26028,17,CON201,Concurrent Programming,Threads and synchronization.,17,Professor,2026-09-22
+129,S26029,6,ALG201,Algorithms,"Complexity, graphs and problem solving.",6,Associate Professor,2026-09-10
+129,S26029,21,DB301,Applied Database Design,Schema design workshop.,1,Professor,2026-09-23
+129,S26029,22,NET301,Network Protocols,,2,Associate Professor,2026-09-08
+130,S26030,2,NET201,Computer Networks,"Transport, addressing and subnetting.",2,Associate Professor,2026-09-09
+130,S26030,3,ARC201,Computer Architecture,Processor datapaths and memory behavior.,3,Assistant Professor,2026-09-11
+130,S26030,11,MEM201,Memory Systems,"Caches, main memory and locality.",11,Assistant Professor,2026-09-13
+131,S26031,7,DIG201,Digital Logic,Boolean logic and sequential circuits.,7,Assistant Professor,2026-09-12
+131,S26031,8,EMB201,Embedded Systems,Microcontroller peripherals and interrupts.,8,Lecturer,2026-09-14
+131,S26031,16,CMP201,Compiler Design,"Tokens, parsing and intermediate code.",16,Lecturer,2026-09-16
+132,S26032,12,MAT201,Discrete Mathematics,"Sets, graphs and counting.",12,Lecturer,2026-09-15
+132,S26032,13,STA201,Probability for Engineers,Random variables and expectation.,13,Professor,2026-09-17
+132,S26032,21,DB301,Applied Database Design,Schema design workshop.,1,Professor,2026-09-19
+133,S26033,2,NET201,Computer Networks,"Transport, addressing and subnetting.",2,Associate Professor,2026-09-22
+133,S26033,17,CON201,Concurrent Programming,Threads and synchronization.,17,Professor,2026-09-18
+133,S26033,18,TST201,Software Testing,Test design and coverage.,18,Associate Professor,2026-09-20
+134,S26034,7,DIG201,Digital Logic,Boolean logic and sequential circuits.,7,Assistant Professor,2026-09-08
+134,S26034,22,NET301,Network Protocols,,2,Associate Professor,2026-09-21
+134,S26034,23,ARC301,Processor Design,Datapath and control design.,3,Assistant Professor,2026-09-23
+135,S26035,3,ARC201,Computer Architecture,Processor datapaths and memory behavior.,3,Assistant Professor,2026-09-07
+135,S26035,4,OS201,Operating Systems,"Processes, scheduling and virtual memory.",4,Lecturer,2026-09-09
+135,S26035,12,MAT201,Discrete Mathematics,"Sets, graphs and counting.",12,Lecturer,2026-09-11
+136,S26036,8,EMB201,Embedded Systems,Microcontroller peripherals and interrupts.,8,Lecturer,2026-09-10
+136,S26036,9,C201,Systems Programming in C,"Pointers, storage and types.",9,Professor,2026-09-12
+136,S26036,17,CON201,Concurrent Programming,Threads and synchronization.,17,Professor,2026-09-14
+137,S26037,13,STA201,Probability for Engineers,Random variables and expectation.,13,Professor,2026-09-13
+137,S26037,14,NUM201,Numerical Methods,Approximation and iterative solvers.,14,Associate Professor,2026-09-15
+137,S26037,22,NET301,Network Protocols,,2,Associate Professor,2026-09-17
+138,S26038,3,ARC201,Computer Architecture,Processor datapaths and memory behavior.,3,Assistant Professor,2026-09-20
+138,S26038,18,TST201,Software Testing,Test design and coverage.,18,Associate Professor,2026-09-16
+138,S26038,19,IR201,Information Retrieval,Indexes and retrieval evaluation.,19,Assistant Professor,2026-09-18
+139,S26039,8,EMB201,Embedded Systems,Microcontroller peripherals and interrupts.,8,Lecturer,2026-09-23
+139,S26039,23,ARC301,Processor Design,Datapath and control design.,3,Assistant Professor,2026-09-19
+139,S26039,24,OS301,Systems Laboratory,,4,Lecturer,2026-09-21
+140,S26040,4,OS201,Operating Systems,"Processes, scheduling and virtual memory.",4,Lecturer,2026-09-22
+140,S26040,5,DS201,Data Structures,Linear structures and search trees.,5,Professor,2026-09-07
+140,S26040,13,STA201,Probability for Engineers,Random variables and expectation.,13,Professor,2026-09-09
