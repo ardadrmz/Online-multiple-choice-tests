@@ -6,6 +6,7 @@ Group members: Deniz Manav-22070001080 / Arda Durmaz-23070001009 / Dorukhan Evre
 ----------
 Structure
 ----------
+```
 project/
   README.md
   docs/
@@ -18,7 +19,7 @@ project/
     04_objects.sql        3 views, procedure, function, audit table, 2 triggers, bonus index with EXPLAIN
     05_roles.sql          roles mcq_student and mcq_instructor, demo users, application user mcq_app
   app/                    Flask application
-
+```
 ----------
 ## 1. Build the database
 
