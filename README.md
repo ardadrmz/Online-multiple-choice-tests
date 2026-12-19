@@ -20,15 +20,17 @@ project/
   app/                    Flask application
 
 ----------
-1. Build the database
+## 1. Build the database
 
 In MySQL Workbench open and run each file in order (01 → 05)
 ----------
+```
 mysql -u root -p < sql/01_schema.sql
 mysql -u root -p < sql/02_data.sql
 mysql -u root -p < sql/03_queries.sql
 mysql -u root -p < sql/04_objects.sql
 mysql -u root -p < sql/05_roles.sql
+```
 ----------
 
 ## 2. Run the application
