@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %}MCQ Test System{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <span class="brand">MCQ Test System</span>
+  {% if user_role == 'student' %}
+    <a href="{{ url_for('student_home') }}">My tests</a>
+    <a href="{{ url_for('student_results') }}">My scores</a>
+  {% elif user_role == 'instructor' %}
+    <a href="{{ url_for('instructor_home') }}">My tests</a>
+    <a href="{{ url_for('question_bank') }}">Question bank</a>
+    <a href="{{ url_for('new_test') }}">New test</a>
+  {% endif %}
+  {% if user_name %}<span>{{ user_name }} ({{ user_role }})</span> <a href="{{ url_for('logout') }}">Log out</a>{% endif %}
+</header>
+<main>
+  {% for category, message in get_flashed_messages(with_categories=true) %}
+    <div class="flash {{ category }}">{{ message }}</div>
+  {% endfor %}
+  {% block content %}{% endblock %}
+</main>
+</body>
+</html>

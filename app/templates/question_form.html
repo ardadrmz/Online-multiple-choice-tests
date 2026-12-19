@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block content %}
+{% if question %}
+<h1>Edit question {{ question.question_id }}</h1>
+<form method="post" class="card">
+  <label for="question_text">Question</label>
+  <textarea id="question_text" name="question_text">{{ question.question_text }}</textarea>
+  <label for="difficulty_level">Difficulty</label>
+  <select id="difficulty_level" name="difficulty_level">
+    {% for d in ['easy', 'medium', 'hard'] %}<option {% if d == question.difficulty_level %}selected{% endif %}>{{ d }}</option>{% endfor %}
+  </select>
+  <p><button type="submit">Save</button> <a class="button secondary" href="{{ url_for('question_bank') }}">Cancel</a></p>
+</form>
+{% else %}
+<h1>Add a question</h1>
+<form method="post" class="card">
+  <label for="pool_id">Pool</label>
+  <select id="pool_id" name="pool_id">
+    {% for p in pools %}<option value="{{ p.pool_id }}" {% if form.get('pool_id') == p.pool_id|string %}selected{% endif %}>{{ p.pool_name }}</option>{% endfor %}
+  </select>
+  <label for="topic_id">Topic</label>
+  <select id="topic_id" name="topic_id">
+    {% for t in topics %}<option value="{{ t.topic_id }}" {% if form.get('topic_id') == t.topic_id|string %}selected{% endif %}>{{ t.topic_name }}</option>{% endfor %}
+  </select>
+  <label for="difficulty_level">Difficulty</label>
+  <select id="difficulty_level" name="difficulty_level">
+    {% for d in ['easy', 'medium', 'hard'] %}<option {% if form.get('difficulty_level') == d %}selected{% endif %}>{{ d }}</option>{% endfor %}
+  </select>
+  <label for="question_text">Question</label>
+  <textarea id="question_text" name="question_text">{{ form.get('question_text', '') }}</textarea>
+  <label>Choices (2 to 6) and the correct one</label>
+  {% for n in range(1, 7) %}
+  <div style="margin-bottom:6px">
+    <input type="radio" name="correct_no" value="{{ n }}" {% if form.get('correct_no') == n|string %}checked{% endif %}>
+    <input type="text" name="choice_{{ n }}" value="{{ form.get('choice_' ~ n, '') }}" placeholder="Choice {{ n }}" style="max-width:480px">
+  </div>
+  {% endfor %}
+  <p><button type="submit">Add question</button> <a class="button secondary" href="{{ url_for('question_bank') }}">Cancel</a></p>
+</form>
+{% endif %}
+{% endblock %}

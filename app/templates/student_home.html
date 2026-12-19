@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>My tests</h1>
+<table>
+  <tr><th>Course</th><th>Test</th><th>Duration</th><th>Open from</th><th>Open until</th><th>My attempt</th><th></th></tr>
+  {% for t in tests %}
+  <tr>
+    <td>{{ t.course_code }}</td>
+    <td>{{ t.title }}</td>
+    <td>{{ t.duration_minutes }} min</td>
+    <td>{{ t.start_date }}</td>
+    <td>{{ t.end_date }}</td>
+    <td>{{ t.attempt_status or 'not started' }}</td>
+    <td>
+      {% if t.attempt_status == 'in progress' %}
+        <a class="button" href="{{ url_for('take_attempt', attempt_id=t.attempt_id) }}">Continue</a>
+      {% elif not t.attempt_id and t.is_open %}
+        <form method="post" action="{{ url_for('start_attempt', test_id=t.test_id) }}" class="inline">
+          <button type="submit">Start</button>
+        </form>
+      {% elif not t.attempt_id %}
+        <span class="muted">not open</span>
+      {% endif %}
+    </td>
+  </tr>
+  {% else %}
+  <tr><td colspan="7">No published tests in your courses.</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}

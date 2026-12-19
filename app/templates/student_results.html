@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>My scores</h1>
+<table>
+  <tr><th>Course</th><th>Test</th><th>Status</th><th>Started</th><th>Submitted</th><th>Score</th><th>%</th></tr>
+  {% for r in results %}
+  <tr>
+    <td>{{ r.course_code }}</td><td>{{ r.title }}</td><td>{{ r.status }}</td>
+    <td>{{ r.start_time }}</td><td>{{ r.submit_time or '' }}</td>
+    <td>{% if r.status == 'in progress' %}-{% else %}{{ r.score }} / {{ r.total_points }}{% endif %}</td>
+    <td>{% if r.status != 'in progress' %}{{ r.percentage }}{% endif %}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="7">No attempts yet.</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}

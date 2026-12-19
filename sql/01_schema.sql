@@ -1,3 +1,6 @@
+-- 1. Schema
+DROP DATABASE IF EXISTS se2230_mcq;
+DROP DATABASE IF EXISTS se2230_mcq_normalization;
 CREATE DATABASE se2230_mcq;
 CREATE DATABASE se2230_mcq_normalization;
 USE se2230_mcq;
@@ -144,6 +147,7 @@ CREATE TABLE se2230_mcq_normalization.enrollment_flat (
     PRIMARY KEY (student_id, course_id)
 ) ENGINE=InnoDB;
 
+-- 2. Views
 CREATE VIEW v_question_readiness AS
 SELECT q.question_id,
        (SELECT COUNT(*) FROM question_topic AS qt WHERE qt.question_id = q.question_id) AS topic_count,
@@ -252,6 +256,7 @@ UNION ALL SELECT 'test_question', COUNT(*) FROM test_question
 UNION ALL SELECT 'attempt', COUNT(*) FROM attempt
 UNION ALL SELECT 'attempt_answer', COUNT(*) FROM attempt_answer;
 
+-- 3. Procedures and triggers
 DELIMITER //
 
 CREATE PROCEDURE assert_phase2_integrity() READS SQL DATA

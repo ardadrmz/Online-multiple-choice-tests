@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ attempt.course_code }} - {{ attempt.title }}</h1>
+<p class="card">Started {{ attempt.start_time }} · Deadline {{ attempt.deadline }} ·
+  Time left: <span class="timer" id="timer"></span></p>
+<form method="post" action="{{ url_for('submit_attempt', attempt_id=attempt.attempt_id) }}">
+  {% for qid, q in questions.items() %}
+  <div class="card">
+    <p><strong>{{ q.position }}.</strong> {{ q.text }} <span class="muted">({{ q.points }} points)</span></p>
+    {% for no, text in q.choices %}
+      <div><label style="font-weight:normal"><input type="radio" name="q_{{ qid }}" value="{{ no }}"> {{ text }}</label></div>
+    {% endfor %}
+  </div>
+  {% endfor %}
+  {% if demo_mode %}
+  <div class="demo">
+    <input type="checkbox" id="simulate_failure" name="simulate_failure" value="1">
+    <label for="simulate_failure">Demo: make the last step of the transaction fail, to show the ROLLBACK</label>
+  </div>
+  {% endif %}
+  <button type="submit">Submit attempt</button>
+</form>
+<script>
+  let left = {{ seconds_left }};
+  const timer = document.getElementById('timer');
+  function tick() {
+    const m = Math.floor(left / 60), s = left % 60;
+    timer.textContent = m + ':' + String(s).padStart(2, '0');
+    if (left > 0) { left -= 1; setTimeout(tick, 1000); }
+  }
+  tick();
+</script>
+{% endblock %}

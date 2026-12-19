@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Scores: {{ test.title }}</h1>
+<p class="card">Attempts: <strong>{{ summary.attempts }}</strong> · Average score:
+  <strong>{{ summary.average if summary.average is not none else '-' }}</strong></p>
+<table>
+  <tr><th>Rank</th><th>Student number</th><th>Name</th><th>Status</th><th>Score</th><th>Total</th></tr>
+  {% for r in rows %}
+  <tr><td>{{ r.test_rank }}</td><td>{{ r.student_number }}</td><td>{{ r.student_name }}</td>
+      <td>{{ r.status }}</td><td>{{ r.score }}</td><td>{{ r.total_points }}</td></tr>
+  {% else %}
+  <tr><td colspan="6">No attempts yet.</td></tr>
+  {% endfor %}
+</table>
+<p><a href="{{ url_for('instructor_home') }}">Back</a></p>
+{% endblock %}

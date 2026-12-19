@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>My tests</h1>
+<p><a class="button" href="{{ url_for('new_test') }}">Create a test</a></p>
+<table>
+  <tr><th>ID</th><th>Course</th><th>Title</th><th>Status</th><th>Questions</th><th>Total</th><th>Attempts</th><th>Average</th><th>Min</th><th>Max</th><th></th></tr>
+  {% for t in tests %}
+  <tr>
+    <td>{{ t.test_id }}</td><td>{{ t.course_code }}</td><td>{{ t.title }}</td><td>{{ t.status }}</td>
+    <td>{{ t.question_count }}</td><td>{{ t.total_points }}</td><td>{{ t.attempts }}</td>
+    <td>{{ t.avg_score if t.avg_score is not none else '' }}</td>
+    <td>{{ t.min_score if t.min_score is not none else '' }}</td>
+    <td>{{ t.max_score if t.max_score is not none else '' }}</td>
+    <td>
+      <a href="{{ url_for('test_report', test_id=t.test_id) }}">Scores</a>
+      {% if t.status == 'published' %}
+      <form method="post" action="{{ url_for('close_test', test_id=t.test_id) }}" class="inline">
+        <button type="submit" class="secondary">Close</button>
+      </form>
+      {% endif %}
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}

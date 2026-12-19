@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Create a test</h1>
+<form method="post" class="card">
+  <label for="course_id">Course</label>
+  <select id="course_id" name="course_id">
+    {% for c in courses %}<option value="{{ c.course_id }}">{{ c.course_code }} {{ c.course_name }}</option>{% endfor %}
+  </select>
+  <label for="title">Title</label>
+  <input type="text" id="title" name="title" required>
+  <label for="duration_minutes">Duration (minutes)</label>
+  <input type="number" id="duration_minutes" name="duration_minutes" min="1" value="20" required>
+  <label for="start_date">Opens</label>
+  <input type="datetime-local" id="start_date" name="start_date" required>
+  <label for="end_date">Closes</label>
+  <input type="datetime-local" id="end_date" name="end_date" required>
+  <label>Questions and points (in the order they will appear)</label>
+  <table>
+    <tr><th></th><th>ID</th><th>Question</th><th>Difficulty</th><th>Points</th></tr>
+    {% for q in questions %}
+    <tr>
+      <td><input type="checkbox" name="question_id" value="{{ q.question_id }}"></td>
+      <td>{{ q.question_id }}</td><td>{{ q.question_text }}</td><td>{{ q.difficulty_level }}</td>
+      <td><input type="number" name="points_{{ q.question_id }}" value="1" min="0.5" step="0.5" style="width:80px"></td>
+    </tr>
+    {% endfor %}
+  </table>
+  <div><label style="display:inline"><input type="checkbox" name="publish" value="1" checked> Publish now</label></div>
+  <p><button type="submit">Create test</button></p>
+</form>
+{% endblock %}
